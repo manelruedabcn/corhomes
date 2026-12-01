@@ -161,7 +161,7 @@ td.n{white-space:nowrap}
 <label class="f" id="fMail">Email<input type="email" name="email" maxlength="200" autocomplete="email"></label>
 <label class="f">Municipio de la obra (opcional)<input type="text" name="municipio" maxlength="120"></label>
 <label class="ck"><input type="checkbox" name="visita" checked>Quiero que me llaméis para visitar la obra</label>
-<label class="ck"><input type="checkbox" name="consent" required>Acepto que COR STUDIO guarde estos datos para enviarme el cálculo y contactar conmigo sobre mi reforma. Puedo pedir que los borren en cualquier momento escribiendo a studio@cor.homes.</label>
+<label class="ck"><input type="checkbox" name="consent" required>Acepto que COR STUDIO guarde estos datos para enviarme el cálculo y contactar conmigo sobre mi reforma. Puedo pedir que los borren en cualquier momento escribiendo a studio@cor.homes. <a href="/privacidad" target="_blank">Política de privacidad</a>.</label>
 <button type="submit" class="pri" id="enviar">Enviarme el cálculo</button>
 <p id="lmsg" role="status"></p>
 </form>
@@ -393,5 +393,6 @@ lf.addEventListener('submit',async e=>{e.preventDefault();lm.textContent='';
 function esc(t){return String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 }
 </script>
+<footer class="wrap site-footer"><span><a href="/aviso-legal">Aviso legal</a> · <a href="/privacidad">Política de privacidad</a></span></footer>
 </body>
 </html>
