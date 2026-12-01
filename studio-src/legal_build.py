@@ -69,7 +69,7 @@ def studio_page(name, title, desc, body):
 <span>COR STUDIO · una línea de <a href="https://cor.homes">COR HOMES</a></span>
 <span><a href="/aviso-legal">Aviso legal</a> · <a href="/privacidad">Política de privacidad</a> · <a href="/cookies">Cookies</a></span>
 </footer>
-<script src="/cookies.js" defer></script>
+<script src="/cookies.js" defer></script><script src="/wa.js" data-brand="studio" defer></script>
 </body>
 </html>
 '''
@@ -89,7 +89,10 @@ def main():
     js = (SRC / 'cookies.js').read_text(encoding='utf-8')
     (ROOT / 'studio' / 'cookies.js').write_text(js, encoding='utf-8')
     (ROOT / 'app' / 'js' / 'cookies.js').write_text(js, encoding='utf-8')
-    print('OK: studio/{aviso-legal,privacidad,cookies}.html, studio/cookies.js, app/js/cookies.js, app/server/legal.mjs')
+    wa = (SRC / 'wa.js').read_text(encoding='utf-8')
+    (ROOT / 'studio' / 'wa.js').write_text(wa, encoding='utf-8')
+    (ROOT / 'app' / 'js' / 'wa.js').write_text(wa, encoding='utf-8')
+    print('OK: studio/{aviso-legal,privacidad,cookies}.html, studio/cookies.js, app/js/cookies.js, wa.js, app/server/legal.mjs')
 
 
 if __name__ == '__main__':

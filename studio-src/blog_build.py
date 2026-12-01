@@ -193,7 +193,7 @@ def footer(lang):
 <span><a href="{url_of(lang)}">{L['blog']}</a> · www.studio.cor.homes</span>
 <span>{L['legal']}</span>
 </footer>
-<script src="/cookies.js" defer></script>
+<script src="/cookies.js" defer></script><script src="/wa.js" data-brand="studio" defer></script>
 </body>
 </html>
 '''
