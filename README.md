@@ -30,7 +30,7 @@ GitHub Pages solo puede servir archivos estáticos.
 | `app/server/content.mjs` | Textos localizados de la portada y las páginas de servicios. |
 | `app/server/blog.mjs`, `app/server/blog-ca.mjs` | Artículos y metadatos en español y catalán. |
 | `app/server/admin.html` | Panel de inmuebles y consultas. |
-| `app/css/`, `app/js/`, `app/assets/`, `app/configurador/` | Estilos, lógica de navegador, imágenes y configurador con sus modelos y recursos. |
+| `app/css/`, `app/js/`, `app/assets/` | Estilos, lógica de navegador e imágenes. |
 | `worker/index.js`, `scripts/`, `drizzle/` | Worker de referencia, generador, comprobaciones y esquema SQL de D1. |
 
 El servidor elige el idioma del primer segmento de la URL. El español usa la raíz,
@@ -42,7 +42,7 @@ selección del catálogo. `/comprar`, `/vender`, `/autopromocion`, `/proyectos` 
 campos de cada inmueble se muestran tal como se introdujeron. El blog sirve un
 índice y fichas por slug en español y catalán. La navegación inglesa enlaza con
 el blog español y las rutas `/en/blog` redirigen a su equivalente en español.
-El configurador es un conjunto de HTML, CSS y JavaScript estático en español.
+El antiguo configurador se retiró en diciembre de 2026; `/configurador` redirige a `/autopromocion`.
 
 La plantilla común añade navegación, pie, metadatos y enlaces `hreflang`.
 `/llms.txt`, `/robots.txt`, `/sitemap.xml` y las portadas Markdown
