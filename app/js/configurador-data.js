@@ -120,7 +120,7 @@ const CONFIGURADOR = {
     const nom = proyecto.nombre
       ? proyecto.nombre
       : (proyecto.nombre || '');
-    const saludo = nom ? `Hola, soy ${nom}.` : 'Hola,';
+    const saludo = nom ? `Hola COR HOMES, soy ${nom}.` : 'Hola COR HOMES,';
 
     const lineas = [];
 

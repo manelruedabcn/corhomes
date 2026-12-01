@@ -111,7 +111,7 @@
      ═══════════════════════════════════════════════════════ */
   function buildWhatsAppLink(lead) {
     const lines = [
-      'Hola COR.HOMES, os envío mi proyecto:',
+      'Hola COR HOMES, os envío mi proyecto:',
       '',
       'Modelo: ' + lead.modelo,
       'Exterior: ' + lead.exterior,
@@ -220,7 +220,7 @@
             Podéis escribirnos directamente y os atendemos sin demora.
           </p>
           <div class="lead-success-actions">
-            <a href="https://wa.me/34671410508" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+            <a href="https://wa.me/34671410508?text=Hola%20COR%20HOMES%2C%20quer%C3%ADa%20enviaros%20mi%20proyecto%20del%20configurador." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
               Escribir por WhatsApp
             </a>
             <a href="../index.html" class="btn btn-outline">

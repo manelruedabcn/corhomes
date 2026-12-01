@@ -34,7 +34,7 @@ export default async function handler(req, res) {
 <pre style="white-space:pre-wrap;font-family:Inter,Arial,sans-serif;font-size:14px;line-height:1.55;background:#fffdf8;border:1px solid #d9d0bb;border-radius:8px;padding:14px">${esc(resumen)}</pre>
 <p style="background:#DDD5BD;padding:10px 12px;border-radius:6px;font-size:14px"><strong>Son precios aproximados, no un presupuesto.</strong> Para darte un presupuesto válido tenemos que visitar la obra.</p>
 <p style="font-size:14px">Como project manager trabajamos para ti: negociamos los productos y los gremios para que la reforma te salga más económica.</p>
-<p style="font-size:14px">¿Quieres que visitemos la obra? Responde a este email o escríbenos por WhatsApp al <a href="https://wa.me/34671410508">671 410 508</a>.</p>
+<p style="font-size:14px">¿Quieres que visitemos la obra? Responde a este email o escríbenos por WhatsApp al <a href="https://wa.me/34671410508?text=Hola%20COR%20STUDIO%2C%20he%20recibido%20el%20c%C3%A1lculo%20de%20mi%20reforma.">671 410 508</a>.</p>
 </div></div>`;
 
   try {
