@@ -18,6 +18,7 @@ SRC = ROOT / 'studio-src' / 'legal'
 PAGES = {
     'aviso-legal': ('Aviso legal', 'Aviso legal de COR HOMES y COR STUDIO, marcas de TOT ILLUSION SL.'),
     'privacidad': ('Política de privacidad', 'Cómo tratan tus datos COR HOMES y COR STUDIO (TOT ILLUSION SL).'),
+    'cookies': ('Política de cookies', 'Qué cookies usan cor.homes y studio.cor.homes y cómo cambiar tu elección.'),
 }
 
 CSS = (
@@ -66,8 +67,9 @@ def studio_page(name, title, desc, body):
 
 <footer class="wrap site-footer">
 <span>COR STUDIO · una línea de <a href="https://cor.homes">COR HOMES</a></span>
-<span><a href="/aviso-legal">Aviso legal</a> · <a href="/privacidad">Política de privacidad</a></span>
+<span><a href="/aviso-legal">Aviso legal</a> · <a href="/privacidad">Política de privacidad</a> · <a href="/cookies">Cookies</a></span>
 </footer>
+<script src="/cookies.js" defer></script>
 </body>
 </html>
 '''
@@ -84,7 +86,10 @@ def main():
         {f'/{n}': {'title': t, 'description': d, 'html': bodies[n]} for n, (t, d) in PAGES.items()},
         ensure_ascii=False) + ';')
     (ROOT / 'app' / 'server' / 'legal.mjs').write_text('\n'.join(mjs) + '\n', encoding='utf-8')
-    print('OK: studio/aviso-legal.html, studio/privacidad.html, app/server/legal.mjs')
+    js = (SRC / 'cookies.js').read_text(encoding='utf-8')
+    (ROOT / 'studio' / 'cookies.js').write_text(js, encoding='utf-8')
+    (ROOT / 'app' / 'js' / 'cookies.js').write_text(js, encoding='utf-8')
+    print('OK: studio/{aviso-legal,privacidad,cookies}.html, studio/cookies.js, app/js/cookies.js, app/server/legal.mjs')
 
 
 if __name__ == '__main__':

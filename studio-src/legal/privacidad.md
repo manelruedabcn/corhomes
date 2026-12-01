@@ -65,4 +65,4 @@ La web no está dirigida a menores de 14 años y no recogemos sus datos de forma
 
 Podemos actualizar esta política si cambia la normativa o nuestros servicios. Publicaremos siempre la versión vigente con su fecha.
 
-Consulta también nuestro [aviso legal](/aviso-legal).
+Consulta también nuestro [aviso legal](/aviso-legal) y la [política de cookies](/cookies).

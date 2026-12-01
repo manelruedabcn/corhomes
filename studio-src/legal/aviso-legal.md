@@ -45,7 +45,7 @@ La web puede enlazar a sitios de terceros (por ejemplo, WhatsApp o Instagram). T
 
 ## 8. Cookies
 
-La web solo utiliza cookies técnicas, necesarias para su funcionamiento, que no requieren consentimiento. Si en el futuro se usan cookies de análisis o publicidad, se pedirá antes el consentimiento y se informará en una política de cookies.
+La web usa cookies técnicas, necesarias para su funcionamiento, y solo con tu consentimiento cookies de análisis y publicidad. Tienes toda la información en la [política de cookies](/cookies).
 
 ## 9. Idiomas
 
@@ -55,4 +55,4 @@ La web se ofrece en varios idiomas. Si hay discrepancias entre versiones, preval
 
 Este aviso legal se rige por la legislación española. Para cualquier conflicto serán competentes los juzgados y tribunales de Vilanova i la Geltrú, salvo que la persona usuaria sea consumidora, en cuyo caso lo serán los de su domicilio.
 
-Consulta también nuestra [política de privacidad](/privacidad).
+Consulta también nuestra [política de privacidad](/privacidad) y la [política de cookies](/cookies).

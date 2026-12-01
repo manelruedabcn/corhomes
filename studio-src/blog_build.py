@@ -25,7 +25,7 @@ LANG = {
    cta_btn='Pide presupuesto', related='Sigue leyendo', back='Todas las entradas',
    nav=[('/#servicios', 'Servicios'), ('/#metodo', 'Cómo trabajamos'), ('/blog/', 'Blog')],
    footer='COR STUDIO · una línea de',
-   legal='<a href="/aviso-legal">Aviso legal</a> · <a href="/privacidad">Política de privacidad</a>',
+   legal='<a href="/aviso-legal">Aviso legal</a> · <a href="/privacidad">Política de privacidad</a> · <a href="/cookies">Cookies</a>',
    date=lambda y, m, d: f"{d} de {['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'][m-1]} de {y}",
    cats={'plan': 'Planificar la obra', 'estetica': 'Estética y bienestar', 'luz': 'Luz', 'energia': 'Energía y confort', 'espacios': 'Espacios'}),
  'ca': dict(prefix='/ca', locale='ca_ES', home='Inici', blog='Blog', quote='/ca/pressupost',
@@ -38,7 +38,7 @@ LANG = {
    cta_btn='Demana pressupost', related='Continua llegint', back='Totes les entrades',
    nav=[('/ca/#servicios', 'Serveis'), ('/ca/#metodo', 'Com treballem'), ('/ca/blog/', 'Blog')],
    footer='COR STUDIO · una línia de',
-   legal='<a href="/aviso-legal" hreflang="es">Avís legal</a> · <a href="/privacidad" hreflang="es">Política de privacitat</a> (en castellà)',
+   legal='<a href="/aviso-legal" hreflang="es">Avís legal</a> · <a href="/privacidad" hreflang="es">Política de privacitat</a> · <a href="/cookies" hreflang="es">Galetes</a> (en castellà)',
    date=lambda y, m, d: f"{d} {['de gener','de febrer','de març',"d'abril",'de maig','de juny','de juliol',"d'agost",'de setembre',"d'octubre",'de novembre','de desembre'][m-1]} de {y}",
    cats={'plan': "Planificar l'obra", 'estetica': 'Estètica i benestar', 'luz': 'Llum', 'energia': 'Energia i confort', 'espacios': 'Espais'}),
  'en': dict(prefix='/en', locale='en_GB', home='Home', blog='Blog', quote='/en/quote',
@@ -51,7 +51,7 @@ LANG = {
    cta_btn='Get a quote', related='Keep reading', back='All posts',
    nav=[('/en/#servicios', 'Services'), ('/en/#metodo', 'How we work'), ('/en/blog/', 'Blog')],
    footer='COR STUDIO · a line by',
-   legal='<a href="/aviso-legal" hreflang="es">Legal notice</a> · <a href="/privacidad" hreflang="es">Privacy policy</a> (in Spanish)',
+   legal='<a href="/aviso-legal" hreflang="es">Legal notice</a> · <a href="/privacidad" hreflang="es">Privacy policy</a> · <a href="/cookies" hreflang="es">Cookies</a> (in Spanish)',
    date=lambda y, m, d: f"{d} {['January','February','March','April','May','June','July','August','September','October','November','December'][m-1]} {y}",
    cats={'plan': 'Planning the works', 'estetica': 'Style and wellbeing', 'luz': 'Light', 'energia': 'Energy and comfort', 'espacios': 'Spaces'}),
  'ru': dict(prefix='/ru', locale='ru_RU', home='Главная', blog='Блог', quote='/ru/quote',
@@ -64,7 +64,7 @@ LANG = {
    cta_btn='Запросить смету', related='Читайте также', back='Все статьи',
    nav=[('/ru/#servicios', 'Услуги'), ('/ru/#metodo', 'Как мы работаем'), ('/ru/blog/', 'Блог')],
    footer='COR STUDIO · направление',
-   legal='<a href="/aviso-legal" hreflang="es">Правовая информация</a> · <a href="/privacidad" hreflang="es">Политика конфиденциальности</a> (на испанском)',
+   legal='<a href="/aviso-legal" hreflang="es">Правовая информация</a> · <a href="/privacidad" hreflang="es">Политика конфиденциальности</a> · <a href="/cookies" hreflang="es">Cookies</a> (на испанском)',
    date=lambda y, m, d: f"{d} {['января','февраля','марта','апреля','мая','июня','июля','августа','сентября','октября','ноября','декабря'][m-1]} {y} г.",
    cats={'plan': 'Планирование', 'estetica': 'Стиль и благополучие', 'luz': 'Свет', 'energia': 'Энергия и комфорт', 'espacios': 'Пространства'}),
 }
@@ -193,6 +193,7 @@ def footer(lang):
 <span><a href="{url_of(lang)}">{L['blog']}</a> · www.studio.cor.homes</span>
 <span>{L['legal']}</span>
 </footer>
+<script src="/cookies.js" defer></script>
 </body>
 </html>
 '''
