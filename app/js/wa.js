@@ -15,13 +15,13 @@
       name: 'COR HOMES',
       es: { title: '¿En qué te podemos ayudar?', hi: 'Hola, me interesa', from: 'Escribo desde', opts: [
         ['Comprar', 'comprar una vivienda'], ['Vender', 'vender mi propiedad'], ['Construir', 'construir mi casa'],
-        ['Invertir', 'invertir en suelo o en un proyecto'], ['Reforma', 'hacer una reforma (COR STUDIO)'], ['Otra consulta', 'hacer otra consulta']] },
+        ['Invertir', 'invertir en suelo o en un proyecto'], ['Otra consulta', 'hacer otra consulta']] },
       ca: { title: 'En què et podem ajudar?', hi: 'Hola, m’interessa', from: 'Escric des de', opts: [
         ['Comprar', 'comprar un habitatge'], ['Vendre', 'vendre la meva propietat'], ['Construir', 'construir la meva casa'],
-        ['Invertir', 'invertir en sòl o en un projecte'], ['Reforma', 'fer una reforma (COR STUDIO)'], ['Una altra consulta', 'fer una altra consulta']] },
+        ['Invertir', 'invertir en sòl o en un projecte'], ['Una altra consulta', 'fer una altra consulta']] },
       en: { title: 'How can we help you?', hi: 'Hello, I am interested in', from: 'Writing from', opts: [
         ['Buy', 'buying a home'], ['Sell', 'selling my property'], ['Build', 'building my home'],
-        ['Invest', 'investing in land or a project'], ['Renovation', 'a renovation (COR STUDIO)'], ['Other', 'something else']] }
+        ['Invest', 'investing in land or a project'], ['Other', 'something else']] }
     },
     studio: {
       name: 'COR STUDIO',
