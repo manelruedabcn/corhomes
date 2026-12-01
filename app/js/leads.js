@@ -127,7 +127,7 @@
       'WhatsApp: ' + lead.whatsapp,
       'Comentarios: ' + lead.comentarios,
     ];
-    return 'https://wa.me/34652629991?text=' + encodeURIComponent(lines.join('\n'));
+    return 'https://wa.me/34671410508?text=' + encodeURIComponent(lines.join('\n'));
   }
 
   /* ═══════════════════════════════════════════════════════
@@ -220,7 +220,7 @@
             Podéis escribirnos directamente y os atendemos sin demora.
           </p>
           <div class="lead-success-actions">
-            <a href="https://wa.me/34652629991" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+            <a href="https://wa.me/34671410508" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
               Escribir por WhatsApp
             </a>
             <a href="../index.html" class="btn btn-outline">

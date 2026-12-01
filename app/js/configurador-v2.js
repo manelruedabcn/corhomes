@@ -617,7 +617,7 @@ ${proyecto.terrenoDetalles || ''}
 
     // WhatsApp link (sidebar desktop)
     const msj = CONFIGURADOR.buildWhatsAppMessage(proyecto);
-    const waHref = `https://wa.me/34652629991?text=${msj}`;
+    const waHref = `https://wa.me/34671410508?text=${msj}`;
     dom.btnWhatsapp.href = waHref;
     dom.btnWhatsapp.style.display = completados > 0 ? 'inline-flex' : 'none';
 
