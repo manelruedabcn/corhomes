@@ -26,7 +26,7 @@ const readingMinutes=a=>Math.max(1,Math.ceil(articleText(a).split(/\s+/).length/
 const blogCard=(a,i,lang='es')=>`<article class="blog-card"><div class="blog-card-meta"><small>${esc(a.category)}</small><span>${String(i+1).padStart(2,'0')}</span></div><h2><a href="${lang==='ca'?'/ca':''}/blog/${a.slug}">${esc(a.title)}</a></h2><p>${esc(a.description)}</p><a class="blog-read" href="${lang==='ca'?'/ca':''}/blog/${a.slug}" aria-label="${lang==='ca'?'Llegeix':'Leer'}: ${esc(a.title)}">${lang==='ca'?'Llegeix la guia':'Leer la guía'} <span aria-hidden="true">↗</span></a><span class="blog-readtime">${readingMinutes(a)} min de lectura</span></article>`;
 function serviceSchema(service,path,lang){
  const url=base+(lang==='es'?'':'/'+lang)+path;
- const provider={'@type':'RealEstateAgent','@id':base+'/#organization',name:'COR HOMES',url:base+'/',email:'hola@cor.homes'};
+ const provider={'@type':'RealEstateAgent','@id':base+'/#organization',name:'COR HOMES',url:base+'/',email:'hola@cor.homes',sameAs:['https://www.instagram.com/cor.homes/']};
  const website={'@type':'WebSite','@id':base+'/#website',url:base+'/',name:'COR HOMES',publisher:{'@id':provider['@id']},inLanguage:['es','en','ca']};
  const title=service.title.replace(/<br>/g,' ');
  const entity={'@type':'Service','@id':url+'#service',name:service.intent,serviceType:service.intent,description:service.intro,url,areaServed:[{'@type':'Place',name:'Barcelona'},{'@type':'Place',name:'Garraf'}],provider:{'@id':provider['@id']},mainEntityOfPage:{'@id':url+'#webpage'},offers:{'@type':'Offer',url:url+'#contact',name:service.cta,description:service.note,seller:{'@id':provider['@id']},itemOffered:{'@id':url+'#service'}}};
