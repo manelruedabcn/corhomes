@@ -192,6 +192,7 @@ def footer(lang):
 <span>{L['footer']} <a href="https://cor.homes">COR HOMES</a></span>
 <span><a href="{url_of(lang)}">{L['blog']}</a> · www.studio.cor.homes</span>
 <span>{L['legal']}</span>
+<span><a href="https://www.instagram.com/corstudio.homes/" target="_blank" rel="noopener">Instagram ↗</a> · <a href="https://www.facebook.com/profile.php?id=61596759945544" target="_blank" rel="noopener">Facebook ↗</a></span>
 </footer>
 <script src="/cookies.js" defer></script><script src="/wa.js" data-brand="studio" defer></script>
 </body>
